@@ -720,7 +720,7 @@
     .compare-container {
       position: relative;
       width: 100%;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 1 / 1;
       border-radius: 20px;
       overflow: hidden;
       touch-action: pan-y;
@@ -1865,6 +1865,7 @@
     function updateBeforeImgWidth() {
       if (compareBox && compareBeforeImg) {
         compareBeforeImg.style.width = compareBox.offsetWidth + "px";
+        compareBeforeImg.style.height = compareBox.offsetHeight + "px";
       }
     }
     window.addEventListener("resize", updateBeforeImgWidth);
